@@ -1,0 +1,36 @@
+{
+  "name": "grok-explain",
+  "version": "1.0.0",
+  "description": "Pipe any error or failing command into Grok (xAI) and get the root cause and fix.",
+  "type": "module",
+  "bin": {
+    "grok-explain": "bin/grok-explain.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "grok",
+    "xai",
+    "debugging",
+    "errors",
+    "stack-trace",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/myn4ki/grok-explain.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "homepage": "https://github.com/myn4ki/grok-explain#readme",
+  "bugs": {
+    "url": "https://github.com/myn4ki/grok-explain/issues"
+  }
+}
